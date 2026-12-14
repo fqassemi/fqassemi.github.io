@@ -1,2 +1,5 @@
 # Welcome 
-Personal site 
+Personal site
+
+- [CV](/cv/)
+- [Rates](/rates/)
